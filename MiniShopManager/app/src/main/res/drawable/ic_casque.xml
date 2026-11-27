@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Casque Bluetooth -->
+    <path android:strokeColor="#FF5E35B1" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M10,28V24a14,14 0,0 1,28 0V28" />
+    <path android:fillColor="#FF7E57C2" android:pathData="M7,27h7v13h-7a2,2 0,0 1,-2 -2v-9a2,2 0,0 1,2 -2z" />
+    <path android:fillColor="#FF7E57C2" android:pathData="M34,27h7a2,2 0,0 1,2 2v9a2,2 0,0 1,-2 2h-7z" />
+</vector>
