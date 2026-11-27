@@ -1,0 +1,10 @@
+{
+  "produits": [
+    {"nom": "Téléphone", "prix": 899, "image": "ic_telephone"},
+    {"nom": "Casque Bluetooth", "prix": 149, "image": "ic_casque"},
+    {"nom": "Montre connectée", "prix": 299, "image": "ic_montre"},
+    {"nom": "Chargeur USB", "prix": 39, "image": "ic_chargeur"},
+    {"nom": "Accessoires", "prix": 59, "image": "ic_accessoires"},
+    {"nom": "Cosmétiques", "prix": 45, "image": "ic_cosmetiques"}
+  ]
+}
