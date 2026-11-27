@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Cosmétiques (rouge à lèvres) -->
+    <path android:fillColor="#FFE91E63" android:pathData="M19,22v-10l10,-6v16z" />
+    <path android:fillColor="#FFFFD54F" android:pathData="M17,22h14v6h-14z" />
+    <path android:fillColor="#FF424242" android:pathData="M15,28h18v16h-18z" />
+</vector>

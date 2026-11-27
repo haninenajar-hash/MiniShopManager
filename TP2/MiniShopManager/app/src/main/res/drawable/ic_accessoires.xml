@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Accessoires (lunettes de soleil) -->
+    <path android:fillColor="#FF212121" android:pathData="M5,20h15v5a7,7 0,0 1,-7 7h-1a7,7 0,0 1,-7 -7z" />
+    <path android:fillColor="#FF212121" android:pathData="M28,20h15v5a7,7 0,0 1,-7 7h-1a7,7 0,0 1,-7 -7z" />
+    <path android:strokeColor="#FF212121" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M20,22h8M5,20L2,16M43,20L46,16" />
+</vector>
