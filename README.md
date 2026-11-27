@@ -11,10 +11,11 @@ Enseignantes : Asma Ayari & Amani Chouikhi – Outil : Android Studio.
 
 ## Contenu du dépôt
 
-Le dépôt contient deux projets Android Studio indépendants :
+Le dossier `TP2/` du dépôt **MiniShopManager** contient deux projets Android Studio indépendants
+(le projet du TP1 reste à la racine du dépôt) :
 
 ```
-TP2-Catalogue-Statique/
+TP2/
 ├── ListePays/          # Exercice : liste de pays (ListView + ArrayAdapter + Toast)
 ├── MiniShopManager/    # Travail à faire : catalogue de produits du MiniShop Manager
 └── screenshots/        # Captures d'écran de l'exécution sur émulateur
@@ -60,9 +61,9 @@ Prérequis : Android Studio (AGP 9.4, Gradle 9.6 via le wrapper), Android SDK 37
 
 1. Cloner le dépôt :
    ```bash
-   git clone https://github.com/haninenajar-hash/TP2-Catalogue-Statique.git
+   git clone https://github.com/haninenajar-hash/MiniShopManager.git
    ```
-2. Dans Android Studio : **File → Open** puis choisir le dossier `ListePays` **ou** `MiniShopManager`.
+2. Dans Android Studio : **File → Open** puis choisir le dossier `TP2/ListePays` **ou** `TP2/MiniShopManager`.
 3. Laisser Gradle synchroniser le projet, puis cliquer sur **Run ▶** avec un émulateur démarré.
 
 En ligne de commande (depuis le dossier d'un projet) :
