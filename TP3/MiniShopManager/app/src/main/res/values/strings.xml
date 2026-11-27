@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MiniShop Manager</string>
+
+    <!-- Écran de connexion -->
+    <string name="titre_login">MiniShop Manager</string>
+    <string name="hint_utilisateur">Nom d\'utilisateur</string>
+    <string name="se_souvenir">Se souvenir de moi</string>
+    <string name="connexion">Connexion</string>
+
+    <!-- Accueil et catalogue -->
+    <string name="voir_catalogue">Voir le Catalogue</string>
+    <string name="titre_catalogue">Catalogue des produits</string>
+    <string name="image_produit">Image du produit</string>
+</resources>
