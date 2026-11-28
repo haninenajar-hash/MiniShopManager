@@ -82,5 +82,11 @@ sélectionner l'émulateur puis **Run ▶**. Dans VS Code : ouvrir le dossier pu
 - `flutter analyze` : aucune erreur ni avertissement (uniquement l'info de dépréciation ci-dessus).
 - Exécution réelle de l'interface (build web local) : hello_world affiche « Mon Premier Projet Flutter » et
   « Hello World ! » ; le compteur affiche 0 puis **3** après trois clics sur « + », comme les figures du sujet.
-- Exécution sur l'émulateur Android : **en attente** de l'installation du NDK 28.2 sur le poste de développement
-  (les captures d'écran Android seront ajoutées ensuite).
+- Exécution sur l'émulateur Android Pixel 7 (API 37) après `flutter build apk --debug` :
+  hello_world affiche le titre et « Hello World ! » ; compteur : 0 au démarrage puis **3** après trois appuis sur « + ».
+
+## Captures d'écran (émulateur Android)
+
+| Hello World | Compteur (0) | Compteur (3 appuis) |
+|---|---|---|
+| ![](screenshots/01_hello_world.png) | ![](screenshots/02_compteur_0.png) | ![](screenshots/03_compteur_3.png) |
