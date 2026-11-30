@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ligne du panier (ConstraintLayout) : image, nom, prix unitaire, quantité, sous-total, suppression -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bloc"
+    android:padding="12dp">
+
+    <ImageView
+        android:id="@+id/ivProduit"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_image"
+        android:importantForAccessibility="no"
+        android:padding="8dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvNom"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:textColor="@color/texte"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/btnSupprimer"
+        app:layout_constraintStart_toEndOf="@id/ivProduit"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvPrixUnitaire"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="2dp"
+        android:textColor="@color/texte_secondaire"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toStartOf="@id/btnSupprimer"
+        app:layout_constraintStart_toEndOf="@id/ivProduit"
+        app:layout_constraintTop_toBottomOf="@id/tvNom" />
+
+    <ImageButton
+        android:id="@+id/btnSupprimer"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_supprimer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/texte_secondaire" />
+
+    <include
+        android:id="@+id/selecteur"
+        layout="@layout/selecteur_quantite"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintStart_toEndOf="@id/ivProduit"
+        app:layout_constraintTop_toBottomOf="@id/tvPrixUnitaire" />
+
+    <TextView
+        android:id="@+id/tvSousTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/primaire_fonce"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/selecteur"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/selecteur" />
+</androidx.constraintlayout.widget.ConstraintLayout>

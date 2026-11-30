@@ -8,7 +8,7 @@ import android.widget.ArrayAdapter
 import android.widget.ImageView
 import android.widget.TextView
 
-// ArrayAdapter personnalisé : affiche l'image, le nom et le prix de chaque produit
+// ArrayAdapter personnalisé : affiche l'image, le nom, la catégorie et le prix de chaque produit
 class ProduitAdapter(context: Context, produits: List<Produit>) :
     ArrayAdapter<Produit>(context, 0, produits) {
 
@@ -20,7 +20,8 @@ class ProduitAdapter(context: Context, produits: List<Produit>) :
         val produit = getItem(position)!!
         view.findViewById<ImageView>(R.id.ivProduit).setImageResource(produit.image)
         view.findViewById<TextView>(R.id.tvNomProduit).text = produit.nom
-        view.findViewById<TextView>(R.id.tvPrixProduit).text = "${produit.prix} DT"
+        view.findViewById<TextView>(R.id.tvCategorieProduit).text = produit.categorie
+        view.findViewById<TextView>(R.id.tvPrixProduit).text = prixTexte(produit.prix)
 
         return view
     }

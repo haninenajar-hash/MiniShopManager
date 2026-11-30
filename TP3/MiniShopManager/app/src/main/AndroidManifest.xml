@@ -3,7 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <application
-        android:allowBackup="true"
+        android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
@@ -22,10 +22,30 @@
             </intent-filter>
         </activity>
         <activity
+            android:name=".InscriptionActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
             android:name=".MainActivity"
             android:exported="false" />
         <activity
             android:name=".CatalogueActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProduitDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PanierActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CommandeActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ConfirmationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CommandesActivity"
             android:exported="false" />
     </application>
 

@@ -1,58 +1,38 @@
 package com.example.minishopmanager
 
-import android.content.ContentValues
+import android.content.Intent
 import android.os.Bundle
 import android.widget.ListView
-import android.widget.Toast
-import androidx.appcompat.app.AppCompatActivity
-import org.json.JSONObject
+import android.widget.TextView
 
-class CatalogueActivity : AppCompatActivity() {
+/** Catalogue (TP3) : produits lus depuis assets/produits.json, éventuellement filtrés par catégorie. */
+class CatalogueActivity : BaseActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        if (isFinishing) return
         setContentView(R.layout.activity_catalogue)
 
-        val listView = findViewById<ListView>(R.id.listViewProduits)
+        // Catégorie reçue par Intent (null = tout le catalogue)
+        val categorie = intent.getStringExtra(EXTRA_CATEGORIE)
+        configurerToolbar(categorie ?: getString(R.string.titre_catalogue))
 
-        // Charger les produits depuis assets/produits.json
-        val produits = lireProduitsDepuisJSON()
+        val produits = Catalogue.charger(this).filter { categorie == null || it.categorie == categorie }
+        findViewById<TextView>(R.id.tvResultat).text = "${produits.size} produit(s)"
 
         // L'adaptateur lie la liste des produits au ListView
-        val adapter = ProduitAdapter(this, produits)
-        listView.adapter = adapter
+        val listView = findViewById<ListView>(R.id.listViewProduits)
+        listView.adapter = ProduitAdapter(this, produits)
 
-        // Clic sur un produit : ajout dans la table "panier" + Toast de confirmation
+        // Clic sur un produit : ouverture de sa fiche (identifiant transmis par Intent)
         listView.setOnItemClickListener { _, _, position, _ ->
-            val produit = produits[position]
-
-            val dbHelper = DBHelper(this)
-            val db = dbHelper.writableDatabase
-            val values = ContentValues().apply {
-                put("nom", produit.nom)
-                put("prix", produit.prix)
-            }
-            db.insert("panier", null, values)
-            db.close()
-
-            Toast.makeText(this, "${produit.nom} ajouté au panier", Toast.LENGTH_SHORT).show()
+            val intent = Intent(this, ProduitDetailActivity::class.java)
+            intent.putExtra(ProduitDetailActivity.EXTRA_PRODUIT_ID, produits[position].id)
+            startActivity(intent)
         }
     }
 
-    // Lire le fichier JSON et construire la liste des produits
-    private fun lireProduitsDepuisJSON(): ArrayList<Produit> {
-        val produits = ArrayList<Produit>()
-        val inputStream = assets.open("produits.json")
-        val jsonString = inputStream.bufferedReader().use { it.readText() }
-
-        val jsonObject = JSONObject(jsonString)
-        val jsonArray = jsonObject.getJSONArray("produits")
-        for (i in 0 until jsonArray.length()) {
-            val p = jsonArray.getJSONObject(i)
-            // Retrouver l'image (drawable) à partir de son nom écrit dans le JSON
-            val image = resources.getIdentifier(p.getString("image"), "drawable", packageName)
-            produits.add(Produit(p.getString("nom"), p.getInt("prix"), image))
-        }
-        return produits
+    companion object {
+        const val EXTRA_CATEGORIE = "CATEGORIE"
     }
 }

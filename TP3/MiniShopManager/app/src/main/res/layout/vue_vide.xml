@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- État vide réutilisable (panier, commandes) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:visibility="gone">
+
+    <ImageView
+        android:id="@+id/ivVide"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_pastille"
+        android:importantForAccessibility="no"
+        android:padding="14dp"
+        android:src="@drawable/ic_panier"
+        app:tint="@color/primaire" />
+
+    <TextView
+        android:id="@+id/tvVideTitre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textColor="@color/texte"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvVideMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        style="@style/Secondaire" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVide"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/voir_catalogue" />
+</LinearLayout>

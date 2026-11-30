@@ -2,7 +2,19 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <!-- Couleur d'arrière-plan du catalogue -->
+    <!-- Identité MiniShop (orange du TP2/TP3) -->
     <color name="fond_catalogue">#FFFFF3E0</color>
     <color name="titre_catalogue">#FFE65100</color>
+    <color name="primaire">#FFE65100</color>
+    <color name="primaire_fonce">#FFBF360C</color>
+    <color name="primaire_clair">#FFFFF3E0</color>
+    <!-- Neutres -->
+    <color name="fond">#FFF6F5F3</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="texte">#FF1E1C1A</color>
+    <color name="texte_secondaire">#FF6E6A65</color>
+    <color name="trait">#FFE7E3DE</color>
+    <color name="image_fond">#FFF2EFEB</color>
+    <color name="succes">#FF2E7D32</color>
+    <color name="danger">#FFC62828</color>
 </resources>

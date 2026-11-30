@@ -1,14 +1,56 @@
 <resources>
     <string name="app_name">MiniShop Manager</string>
 
-    <!-- Écran de connexion -->
+    <!-- Connexion / inscription -->
     <string name="titre_login">MiniShop Manager</string>
-    <string name="hint_utilisateur">Nom d\'utilisateur</string>
-    <string name="se_souvenir">Se souvenir de moi</string>
     <string name="connexion">Connexion</string>
+    <string name="sous_titre_login">Connectez-vous pour consulter le catalogue et vos commandes.</string>
+    <string name="hint_utilisateur">Nom d\'utilisateur</string>
+    <string name="hint_mot_de_passe">Mot de passe</string>
+    <string name="hint_confirmation">Confirmer le mot de passe</string>
+    <string name="se_souvenir">Se souvenir de moi</string>
+    <string name="se_connecter">Se connecter</string>
+    <string name="creer_compte">Pas encore de compte ? Créer un compte</string>
+    <string name="inscription">Créer un compte</string>
+    <string name="sous_titre_inscription">Le compte est enregistré sur ce téléphone (base SQLite). Le mot de passe n\'est jamais stocké en clair.</string>
+    <string name="aide_utilisateur">3 caractères minimum, sans espace</string>
+    <string name="aide_mot_de_passe">6 caractères minimum, dont une lettre et un chiffre</string>
+    <string name="creer_le_compte">Créer le compte</string>
+    <string name="deconnexion">Se déconnecter</string>
 
     <!-- Accueil et catalogue -->
-    <string name="voir_catalogue">Voir le Catalogue</string>
-    <string name="titre_catalogue">Catalogue des produits</string>
+    <string name="accueil">Accueil</string>
+    <string name="sous_titre_accueil">Que souhaitez-vous consulter aujourd\'hui ?</string>
+    <string name="categories">Catégories</string>
+    <string name="voir_catalogue">Voir tout le catalogue</string>
+    <string name="titre_catalogue">Catalogue</string>
     <string name="image_produit">Image du produit</string>
+    <string name="description">Description</string>
+    <string name="quantite">Quantité</string>
+    <string name="diminuer">Diminuer la quantité</string>
+    <string name="augmenter">Augmenter la quantité</string>
+    <string name="total">Total</string>
+    <string name="ajouter_au_panier">Ajouter au panier</string>
+
+    <!-- Panier et commande -->
+    <string name="panier">Panier</string>
+    <string name="passer_commande">Passer la commande</string>
+    <string name="panier_vide">Votre panier est vide</string>
+    <string name="panier_vide_message">Ajoutez des produits depuis le catalogue.</string>
+    <string name="commande">Finaliser la commande</string>
+    <string name="coordonnees">Coordonnées</string>
+    <string name="hint_nom_complet">Nom et prénom</string>
+    <string name="hint_telephone">Téléphone</string>
+    <string name="mode_reception">Mode de réception</string>
+    <string name="livraison_domicile">Livraison à domicile (7 DT)</string>
+    <string name="retrait_magasin">Retrait en magasin (gratuit)</string>
+    <string name="hint_adresse">Adresse de livraison</string>
+    <string name="recapitulatif">Récapitulatif</string>
+    <string name="paiement_livraison">Paiement à la réception de la commande (espèces ou carte).</string>
+    <string name="commande_confirmee">Commande confirmée</string>
+    <string name="voir_mes_commandes">Voir mes commandes</string>
+    <string name="retour_accueil">Retour à l\'accueil</string>
+    <string name="mes_commandes">Mes commandes</string>
+    <string name="aucune_commande">Aucune commande pour le moment</string>
+    <string name="aucune_commande_message">Vos commandes validées apparaîtront ici.</string>
 </resources>

@@ -1,9 +1,87 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.MiniShopManager" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <!-- Thème de l'application : clair, un seul accent (orange MiniShop) -->
+    <style name="Base.Theme.MiniShopManager" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primaire</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primaire_clair</item>
+        <item name="colorOnPrimaryContainer">@color/primaire_fonce</item>
+        <item name="colorSecondary">@color/primaire</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceContainer">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="colorSurfaceContainerHighest">@color/image_fond</item>
+        <item name="colorOnSurface">@color/texte</item>
+        <item name="colorOnSurfaceVariant">@color/texte_secondaire</item>
+        <item name="colorOutline">@color/trait</item>
+        <item name="colorError">@color/danger</item>
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="android:windowBackground">@color/fond</item>
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="materialButtonStyle">@style/Bouton</item>
+        <item name="textInputStyle">@style/Champ</item>
     </style>
 
     <style name="Theme.MiniShopManager" parent="Base.Theme.MiniShopManager" />
+
+    <style name="Bouton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">10dp</item>
+    </style>
+
+    <style name="Bouton.Contour" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">10dp</item>
+        <item name="strokeColor">@color/trait</item>
+    </style>
+
+    <style name="Bouton.Texte" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Bouton.Icone" parent="Widget.Material3.Button.IconButton.Outlined">
+        <item name="strokeColor">@color/trait</item>
+        <item name="iconTint">@color/texte</item>
+    </style>
+
+    <style name="Champ" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">10dp</item>
+        <item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item>
+        <item name="boxCornerRadiusBottomEnd">10dp</item>
+        <item name="boxStrokeColor">@color/primaire</item>
+    </style>
+
+    <!-- Textes -->
+    <style name="Titre">
+        <item name="android:textColor">@color/texte</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Section">
+        <item name="android:textColor">@color/texte_secondaire</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="Secondaire">
+        <item name="android:textColor">@color/texte_secondaire</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Liste">
+        <item name="android:divider">@color/trait</item>
+        <item name="android:dividerHeight">1dp</item>
+        <item name="android:background">@drawable/bg_bloc</item>
+        <item name="android:listSelector">?attr/selectableItemBackground</item>
+    </style>
 </resources>

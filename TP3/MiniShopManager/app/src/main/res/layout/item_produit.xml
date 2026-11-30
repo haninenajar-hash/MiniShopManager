@@ -1,36 +1,60 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Présentation d'une ligne du ListView : image + nom + prix du produit -->
+<!-- Ligne du catalogue : image + nom + catégorie + prix -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
+    android:background="@drawable/bg_bloc"
     android:gravity="center_vertical"
     android:orientation="horizontal"
     android:padding="12dp">
 
     <ImageView
         android:id="@+id/ivProduit"
-        android:layout_width="56dp"
-        android:layout_height="56dp"
-        android:contentDescription="@string/image_produit" />
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:background="@drawable/bg_image"
+        android:contentDescription="@string/image_produit"
+        android:padding="10dp" />
 
     <LinearLayout
-        android:layout_width="wrap_content"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
+        android:layout_marginStart="14dp"
+        android:layout_weight="1"
         android:orientation="vertical">
 
         <TextView
             android:id="@+id/tvNomProduit"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textColor="@color/black"
-            android:textSize="18sp" />
+            android:textColor="@color/texte"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvCategorieProduit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:maxLines="1"
+            android:textColor="@color/texte_secondaire"
+            android:textSize="13sp" />
 
         <TextView
             android:id="@+id/tvPrixProduit"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textColor="@color/titre_catalogue"
-            android:textSize="15sp" />
+            android:layout_marginTop="6dp"
+            android:textColor="@color/primaire_fonce"
+            android:textSize="15sp"
+            android:textStyle="bold" />
     </LinearLayout>
+
+    <ImageView
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_chevron"
+        app:tint="@color/texte_secondaire" />
 </LinearLayout>

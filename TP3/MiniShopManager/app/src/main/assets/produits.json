@@ -1,10 +1,24 @@
 {
   "produits": [
-    {"nom": "Téléphone", "prix": 899, "image": "ic_telephone"},
-    {"nom": "Casque Bluetooth", "prix": 149, "image": "ic_casque"},
-    {"nom": "Montre connectée", "prix": 299, "image": "ic_montre"},
-    {"nom": "Chargeur USB", "prix": 39, "image": "ic_chargeur"},
-    {"nom": "Accessoires", "prix": 59, "image": "ic_accessoires"},
-    {"nom": "Cosmétiques", "prix": 45, "image": "ic_cosmetiques"}
+    {"id": 1, "nom": "Téléphone", "prix": 899, "image": "ic_telephone", "categorie": "Smartphones et montres",
+     "description": "Smartphone 6,5 pouces, 128 Go de stockage, double capteur photo 50 Mpx et batterie 5000 mAh. Garantie 1 an."},
+    {"id": 2, "nom": "Montre connectée", "prix": 299, "image": "ic_montre", "categorie": "Smartphones et montres",
+     "description": "Suivi d'activité, fréquence cardiaque et notifications du téléphone. Étanche, jusqu'à 7 jours d'autonomie."},
+    {"id": 3, "nom": "Casque Bluetooth", "prix": 149, "image": "ic_casque", "categorie": "Audio",
+     "description": "Casque sans fil à réduction de bruit, 30 heures d'écoute, pliable avec étui de transport."},
+    {"id": 4, "nom": "Enceinte portable", "prix": 179, "image": "ic_enceinte", "categorie": "Audio",
+     "description": "Enceinte Bluetooth résistante aux éclaboussures, son 360°, 12 heures d'autonomie."},
+    {"id": 5, "nom": "Ordinateur portable", "prix": 2490, "image": "ic_ordinateur", "categorie": "Informatique",
+     "description": "Écran 15,6 pouces Full HD, processeur 8 cœurs, 16 Go de RAM et SSD de 512 Go."},
+    {"id": 6, "nom": "Clavier sans fil", "prix": 89, "image": "ic_clavier", "categorie": "Informatique",
+     "description": "Clavier AZERTY silencieux, connexion 2,4 GHz, piles fournies (autonomie 12 mois)."},
+    {"id": 7, "nom": "Souris sans fil", "prix": 49, "image": "ic_souris", "categorie": "Informatique",
+     "description": "Souris ergonomique 1600 DPI avec récepteur USB nano, compatible Windows et macOS."},
+    {"id": 8, "nom": "Chargeur USB", "prix": 39, "image": "ic_chargeur", "categorie": "Accessoires",
+     "description": "Chargeur rapide 20 W avec port USB-C, câble de 1 m inclus."},
+    {"id": 9, "nom": "Kit d'accessoires", "prix": 59, "image": "ic_accessoires", "categorie": "Accessoires",
+     "description": "Coque de protection, verre trempé et support de bureau pour smartphone."},
+    {"id": 10, "nom": "Coffret cosmétiques", "prix": 45, "image": "ic_cosmetiques", "categorie": "Beauté",
+     "description": "Coffret soin visage : crème hydratante, sérum et baume à lèvres."}
   ]
 }
